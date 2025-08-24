@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Parquímetro Online</title>
+    <link rel="icon" href="pixel-icon.jpg">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+    <!--Link da fonte do texto-->
+   <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet">
+
+    <!--Link da fonte subtítulos-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300&display=swap" rel="stylesheet">
+    <!--Link fonte texto comum-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!--Menu hamburger-->
+    <header class="barraSuperior">
+        <div class="menu-icon">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+        <div class="perfilUsuario">
+            <img src="yellow-user-icon.svg" alt="Foto do Usuario">
+        </div>
+    </header>  
+</head>
+<body>
+  <!--cabeçalho-->
+  <header> 
+  <h1>Parquímetro Online</h1>
+    <h2>Valores por tempo: </h2>
+    </header>
+<!--Tabela de valores-->
+  <table>
+    <tr>
+      <th>Valor</th>
+      <th>Tempo</th>
+    </tr>
+    <tr>
+      <td>R$ 1,00</td>
+      <td>30 minutos</td>
+    </tr>
+    <tr>
+      <td>R$ 1,75</td>
+      <td>60 minutos</td>
+    </tr>
+    <tr>
+      <td>R$ 3,00</td>
+      <td>120 minutos (tempo máximo permitido)</td>
+    </tr>
+  </table>
+  <!--Inserção de valor pago-->
+  <section>
+    <input type="number" id="valor" placeholder="Insira um Valor: ">
+    <p id="resultado"></p>
+    <button onclick="processar()">Inserir</button>
+  </section>
+</body>
+</html>

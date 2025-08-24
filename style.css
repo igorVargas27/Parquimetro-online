@@ -1,0 +1,120 @@
+*{
+  margin: 0;
+  padding: 0;
+}
+html{
+    height: 100%;
+}
+/*Article*/
+article{
+    color: #fff;
+}
+
+header h1{
+    font-family: 'Bebas Neue', serif;
+    font-size: 48px;
+    font-weight: normal;
+    letter-spacing: -0.5px;
+    text-align: center;
+    color: #ffffff;
+}
+
+section h2{
+    font-family: 'Poppins', serif;
+    color: #ffffff;
+}
+
+/*Section*/
+section h2{
+    text-align: left;
+    margin-bottom: 15px;
+    font-size: 20px;
+}
+input{
+    padding: 3px;
+    margin: 10px auto;
+    border-radius: 10px;
+}
+
+/* Barra superior */
+.barraSuperior {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 16px;
+    background: rgba(14, 25, 125, 0.85);
+}
+
+/* Ícone hambúrguer */
+.menu-icon {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 24px;
+    height: 18px;
+}
+.menu-icon span {
+    display: block;
+    height: 3px;
+    background-color: white;
+    border-radius: 2px;
+}
+
+/* Foto de perfil */
+.perfilUsuario img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+/*Button*/
+button{
+    padding: 12px 24px;
+    border-radius: 8px;
+    font-size: 16px;
+    font-family: 'Inter', arial;
+    cursor: pointer;
+    transition: 0.3s ease;
+    background: #FFDB01; /* amarelo */
+    color: #0E197D;      /* azul escuro */
+    border: none;
+    font-weight: bold;
+}
+
+button:hover{
+    background: #FFD633;
+    color: #2c2c2c;
+}
+
+body{
+    font-family: 'Inter', arial;
+    line-height: 1.6;
+    min-height: 100%;
+    margin: 0;
+    background-image: linear-gradient( 135deg, #FFDB01 10%, #0E197D 100%);    
+    background-attachment: fixed;
+    color: #f5f5f5;
+    padding: 20px;
+
+}
+
+table{
+      border: none;
+      color: #fff;
+      border-collapse: collapse;
+      width: auto;
+      margin: 20px 0;
+      font-family: Arial, sans-serif;
+    }
+    th, td {
+      border: 1px solid #000;
+      padding: 8px;
+      text-align: left;
+      background: #0E197D; /* azul sólido */
+      color: #FFDB01;
+    }
+    th {
+      background-color: #0E197D;
+    }
+
